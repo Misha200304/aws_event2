@@ -1,0 +1,6 @@
+{
+  "name": "AEON Agency",
+  "description": "A monochrome creative and performance marketing studio with a perspective grid, wide editorial type and replaceable media.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
